@@ -22,13 +22,18 @@ create a PivotTable <br/><br/> <br/><br/> <br/><br/> <br/><br/>
 load data 
 
 ![](https://user-images.githubusercontent.com/112943866/189943388-dfb539d4-8c19-4783-bc97-e8157c9dde4b.png)
-<br/><br/> <br/><br/> <br/><br/>
+<br/><br/> 
+
+![](https://user-images.githubusercontent.com/112943866/189943483-dcbb9ff9-1a90-4d5a-8ec5-da0be92635d5.png)<br/><br/> <br/><br/> <br/><br/>
+
 
 join data
-사1<br/><br/> <br/><br/> <br/><br/> 
+
+![](https://user-images.githubusercontent.com/112943866/189943550-0a91163d-7d2e-4db8-a0ab-56ca9d8bbf36.png)
+<br/><br/> <br/><br/> <br/><br/> 
 
 Export data
-사진1 <br/><br/> <br/><br/> 
+https://user-images.githubusercontent.com/112943866/189943649-4f454962-c56a-485e-b472-9da41fd04ff2.png<br/><br/> <br/><br/> <br/><br/>
 
  
 ![image](https://user-images.githubusercontent.com/112943866/189929566-c5f95492-e8d2-4754-b81e-08425066d024.png)
