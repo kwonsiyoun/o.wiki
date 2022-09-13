@@ -1,3 +1,6 @@
 1.6.2 데이터 다운로드
 
-https://user-images.githubusercontent.com/112943866/189898238-8c473f5e-87df-4ddd-bb7d-6a8a3fc58e29.png
+![](https://user-images.githubusercontent.com/112943866/189898238-8c473f5e-87df-4ddd-bb7d-6a8a3fc58e29.png)
+
+Statistical GIS Boundary Files
+
