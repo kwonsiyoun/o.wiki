@@ -27,8 +27,10 @@ join data
 
 Export data
 사진1 <br/><br/> <br/><br/> 
-![image](https://user-images.githubusercontent.com/112943866/189929348-6ae8b171-5365-4684-a06c-ddfb88616d6c.png)
- <br/><br/> <br/><br/> 
+
+ 
+![image](https://user-images.githubusercontent.com/112943866/189929566-c5f95492-e8d2-4754-b81e-08425066d024.png)
+<br/><br/> <br/><br/> 
 
 
 
