@@ -18,3 +18,14 @@ create a PivotTable <br/><br/> <br/><br/> <br/><br/> <br/><br/>
 
 1.6.4 Qgis <br/><br/>
 
+
+load data <br/><br/> <br/><br/>
+사진1 <br/><br/> <br/><br/>
+사진2 <br/><br/> <br/><br/> 
+
+join data <br/><br/> <br/><br/>
+사1
+
+
+
+
