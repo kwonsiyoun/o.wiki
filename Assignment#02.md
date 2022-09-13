@@ -9,3 +9,6 @@ Download the fly-tipping incidents.csv  <br/><br/> <br/><br/> <br/><br/>
 ![](https://user-images.githubusercontent.com/112943866/189899231-7b22014a-954b-409e-aac9-3d17804775ff.png)
 <br/><br/> <br/><br/> <br/><br/> <br/><br/>
 1.6.3 Data pre-processing
+<br/><br/> <br/><br/>
+![](https://user-images.githubusercontent.com/112943866/189900218-a5a1f1df-09b3-49fb-be9e-79b040fb8621.png)
+open the fly-tipping incidents.csv in Excel <br/><br/> <br/><br/> <br/><br/>
