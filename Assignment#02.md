@@ -20,7 +20,9 @@ create a PivotTable <br/><br/> <br/><br/> <br/><br/> <br/><br/>
 
 
 load data 
-사진1 <br/><br/> <br/><br/> <br/><br/>
+
+![](https://user-images.githubusercontent.com/112943866/189943388-dfb539d4-8c19-4783-bc97-e8157c9dde4b.png)
+<br/><br/> <br/><br/> <br/><br/>
 
 join data
 사1<br/><br/> <br/><br/> <br/><br/> 
