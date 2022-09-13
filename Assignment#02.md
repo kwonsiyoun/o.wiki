@@ -15,7 +15,8 @@ open the fly-tipping incidents.csv in Excel <br/><br/> <br/><br/>
 ![](https://user-images.githubusercontent.com/112943866/189900854-9f0d21dc-997d-4e88-a9a4-de6cad3fe132.png)
 create a PivotTable <br/><br/> <br/><br/> <br/><br/> <br/><br/> 
 
-**1.6.4 Qgis **<br/><br/>
+**1.6.4 Qgis **
+<br/><br/>
 
 
 load data 
