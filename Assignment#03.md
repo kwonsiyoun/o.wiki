@@ -12,7 +12,7 @@ Load .csv file
 view the data just input
 ![](https://user-images.githubusercontent.com/112943866/191201510-dc84f01e-5da2-414d-abaa-4d1ed63091da.png) <br/><br/> <br/><br/>
 
-**1.6.5.3 Join Data** <br/><br/> <br/><br/>
+**1.6.5.3 Join Data** <br/><br/> 
 ![](https://user-images.githubusercontent.com/112943866/191203041-08c24254-3644-414f-bced-92ef4fbb3b19.png) <br/><br/> <br/><br/>
 
 result
