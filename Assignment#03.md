@@ -15,5 +15,5 @@ view the data just input
 **1.6.5.3 Join Data** <br/><br/> 
 ![](https://user-images.githubusercontent.com/112943866/191203041-08c24254-3644-414f-bced-92ef4fbb3b19.png) <br/><br/> <br/><br/>
 
-result
+**result**
 ![](https://user-images.githubusercontent.com/112943866/191203881-dfadb826-81b3-4601-9c8c-0f91dd16c10f.png)
