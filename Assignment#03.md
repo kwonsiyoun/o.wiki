@@ -16,4 +16,7 @@ view the data just input
 ![](https://user-images.githubusercontent.com/112943866/191203041-08c24254-3644-414f-bced-92ef4fbb3b19.png) <br/><br/> <br/><br/>
 
 **result**
-![](https://user-images.githubusercontent.com/112943866/191203881-dfadb826-81b3-4601-9c8c-0f91dd16c10f.png)
+![](https://user-images.githubusercontent.com/112943866/191203881-dfadb826-81b3-4601-9c8c-0f91dd16c10f.png)<br/><br/> <br/><br/><br/><br/>
+
+**1.6.6 Export Data**
+![](https://user-images.githubusercontent.com/112943866/191299756-54e9dc8e-4752-4139-8294-5574f6dfc9f3.png)
