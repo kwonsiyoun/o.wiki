@@ -1,4 +1,4 @@
-**1.6.5.2 Load Data** <br/><br/> <br/><br/>
+**1.6.5.2 Load Data** <br/><br/> 
 
 ![](https://user-images.githubusercontent.com/112943866/191196031-e3041730-99bc-445d-b323-1bb0c6e415eb.png)
 <br/><br/> <br/><br/> 
