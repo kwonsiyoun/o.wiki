@@ -8,6 +8,6 @@ Get a summary of the data
 plot - shape file 
 ![](https://user-images.githubusercontent.com/112943866/191197366-3c03f00d-1488-48c5-82e0-0d41a0c100e1.png)<br/><br/> <br/><br/>
 Load .csv file 
-![]https://user-images.githubusercontent.com/112943866/191200175-33fa22f9-a021-4e66-a79e-d0768a758bb9.png <br/><br/> <br/><br/>
+![](https://user-images.githubusercontent.com/112943866/191200175-33fa22f9-a021-4e66-a79e-d0768a758bb9.png) <br/><br/> <br/><br/>
 view the data just input
 ![](https://user-images.githubusercontent.com/112943866/191200436-ad492822-0eda-4a74-ac16-32e4f9634f68.png)
