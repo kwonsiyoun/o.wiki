@@ -1,5 +1,7 @@
 **5.6.1 Load Data**
 ![](https://user-images.githubusercontent.com/112943866/198920293-5e05f464-3ccd-43be-9f2e-65fde036b6c1.png)
+<br/><br/>
+**5.6.2 Manipulate Data**
 ![](https://user-images.githubusercontent.com/112943866/198920513-16dac14a-2d81-4895-89d9-6a1c4499d458.png)
 ![](https://user-images.githubusercontent.com/112943866/198920593-0acfe5f3-cce0-4c8e-8751-36d10e13a7c3.png)
 ![](https://user-images.githubusercontent.com/112943866/198920644-d3d355bb-d1b4-4bf3-b87b-edbb2b30dcb6.png)
